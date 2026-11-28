@@ -1,5 +1,7 @@
 # life-story-animation 🎬
 
+**[⬇️ Download the skill (free)](https://github.com/qnfp/life-story-animation/raw/main/life-story-animation.zip)**
+
 Free Claude skill that makes full **"What If You Were Born As…"** life-story videos.
 Every character, room and map is drawn in Python (Skia). No image generator, no video generator, no editing app.
 
@@ -15,7 +17,7 @@ Every character, room and map is drawn in Python (Skia). No image generator, no 
 - Python + FFmpeg (the skill's doctor checks everything and prints READY)
 
 ## Install
-1. Download `life-story-animation.zip` from **Releases** (right side of this page)
+1. **[⬇️ Download life-story-animation.zip](https://github.com/qnfp/life-story-animation/raw/main/life-story-animation.zip)** (or click the zip file above → Download)
 2. Give it to Claude Code: "install this skill"
 3. Prompt: "Make one 'What if you were born as' episode about <character>."
 
